@@ -76,7 +76,7 @@ If you find this blog series helpful, please consider giving it a star!
 *Minimal but essential math — intuition first*
 
 #### Linear Algebra Core
--  ✅ [Blog 1: Why Vectors Are the Language of ML](Mathematical%Foundations/01_Vectors.md)
+-  ✅ [Blog 1: Why Vectors Are the Language of ML](Mathematical-Foundations/01_Vectors.md)
 - [ ] [Blog 2: Dot Product, Cosine Similarity, and Geometry](blogs/blog-002.md)
 - [ ] [Blog 3: Eigenvalues & Eigenvectors (Intuition Only)](blogs/blog-003.md)
 - [ ] [Blog 4: Matrix Multiplication as Information Flow](blogs/blog-004.md)
